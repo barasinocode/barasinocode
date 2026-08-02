@@ -1,25 +1,11 @@
-# Olá, eu sou a Isabella! 👋✨
+# Oie, eu sou a Isabella! ✨
 
-💻 Formada em **Análise e Desenvolvimento de Sistemas**.
+Formada em **Análise e Desenvolvimento de Sistemas** pela **FATEC Ipiranga**.
 
-📊 Apaixonada por transformar dados em informações úteis através de análise, visualização e tecnologia.
-
-🚀 Atualmente estou desenvolvendo projetos para fortalecer minhas habilidades e conquistar minha primeira oportunidade na área de Dados.
-
+Sou apaixonada por tecnologia, especialmente por Análise de Dados e Cibersegurança. Estou sempre aprendendo, desenvolvendo novos projetos e compartilhando conhecimento. Espero que o que eu construir aqui possa inspirar ou ajudar outras pessoas na jornada pela tecnologia.
 ---
 
-## 📌 Sobre mim
-
-- 📊 Focada em Data Analytics
-- 📈 Desenvolvendo dashboards com Power BI
-- 🐍 Aprendendo Python para Análise de Dados
-- 🗄️ Praticando SQL diariamente
-- 🔒 Explorando fundamentos de Cibersegurança
-- 💡 Compartilhando conhecimento e aprendizados
-
----
-
-## 🚀 Tecnologias
+## Portifólio
 
 <p align="left">
 
@@ -27,54 +13,20 @@
 
 </p>
 
-### Também utilizo
+### Também utilizo 
 
 - 📊 Power BI
 - 📈 Excel
-- 📑 DAX
+- 📑 Figma
 - 🗄 SQL Server
 
 ---
 
-## 📚 Atualmente estudando
+## Vamos nos conectar
 
-✔️ Power BI
+LinkedIn
 
-✔️ SQL
-
-✔️ Python
-
-✔️ Estatística
-
-✔️ Modelagem de Dados
-
-✔️ Cibersegurança
-
----
-
-## 📂 Projetos
-
-📊 Dashboards no Power BI
-
-🐍 Projetos de Análise de Dados com Python
-
-🗄 Exercícios SQL
-
-🔒 Estudos sobre Cibersegurança
-
----
-
-## 🎯 Objetivo
-
-Construir soluções utilizando dados para apoiar tomadas de decisão e continuar evoluindo profissionalmente na área de Tecnologia.
-
----
-
-## 🌎 Vamos nos conectar
-
-💼 LinkedIn
-
-📧 E-mail
+E-mail
 
 ⭐ Obrigada por visitar meu perfil!
 -->
