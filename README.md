@@ -1,12 +1,14 @@
-# Oie, eu sou a Isabella! ✨
+# Oie, eu sou a Isabella!✨
 
 Formada em **Análise e Desenvolvimento de Sistemas** pela **FATEC Ipiranga**.
 
-Sou apaixonada por tecnologia, especialmente por Análise de Dados e Cibersegurança. Estou sempre aprendendo, desenvolvendo novos projetos e compartilhando conhecimento. Espero que o que eu construir aqui possa inspirar ou ajudar outras pessoas na jornada pela tecnologia.
+Sou apaixonada por tecnologia, com foco em Análise de Dados e interesse por Cibersegurança. Este espaço reúne meus projetos, estudos e aprendizados ao longo da minha jornada. Espero que o conteúdo compartilhado aqui possa inspirar, ajudar e incentivar outras pessoas que também estão construindo uma carreira na área de tecnologia.
 ---
 
 ## Portifólio
+---
 
+## Linguagens que eu uso 
 <p align="left">
 
 <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
@@ -28,5 +30,4 @@ LinkedIn
 
 E-mail
 
-⭐ Obrigada por visitar meu perfil!
--->
+💙 Obrigada pela visita! Espero que você encontre algo útil ou inspirador por aqui!!✨
