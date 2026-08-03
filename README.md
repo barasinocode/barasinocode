@@ -2,10 +2,14 @@
 
 Formada em **Análise e Desenvolvimento de Sistemas** pela **FATEC Ipiranga**.
 
-Sou apaixonada por tecnologia, com foco em Análise de Dados e interesse por Cibersegurança. Este espaço reúne meus projetos, estudos e aprendizados ao longo da minha jornada. Espero que o conteúdo compartilhado aqui possa inspirar, ajudar e incentivar outras pessoas que também estão construindo uma carreira na área de tecnologia.
----
+Sou apaixonada por tecnologia, com foco em Análise de Dados e interesse por Cibersegurança. 
 
+Este espaço reúne meus projetos, estudos e aprendizados ao longo da mnha jornada.
+
+Espero que o conteúdo compartilhado aqui possa inspirar, ajudar e incentivar outras pessoas que também estão construindo uma carrera na área de tecnologia!! 
+---
 ## Portifólio
+  www.linkedin.com/in/isabellabarasino
 ---
 
 ## Linguagens que eu uso 
